@@ -14,7 +14,6 @@
                 <img src="https://github.com/diviyeshpatel/diviyeshpatel/blob/main/Skyline.png?raw=true" width="100%" alt="Diviyesh Patel's Entire GitHub Contribution Graph"/>
             </a>
             <a href="https://app.daily.dev/diviyeshpatel"><img src="https://api.daily.dev/devcards/v2/bLJ5cluH7GAtgpjrVjOof.png?type=default&r=vz3" width="375" alt="Diviyesh Patel's Dev Card"/></a>   
-            <div data-iframe-width="150" data-iframe-height="270" data-share-badge-id="4bd82d0a-ca55-4ba0-8e1a-9f2dcaf36088" data-share-badge-host="https://www.credly.com"></div><script type="text/javascript" async src="//cdn.credly.com/assets/utilities/embed.js"></script>
         </td>
     </tr>
 </table>
